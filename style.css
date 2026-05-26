@@ -1,0 +1,167 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins', sans-serif;
+}
+
+body{
+  background:#f8f9fa;
+}
+
+/* Navbar */
+
+.navbar{
+  background:#111827;
+  padding:15px 0;
+}
+
+.navbar-brand{
+  font-size:28px;
+  font-weight:700;
+  color:#ffb703 !important;
+}
+
+.nav-link{
+  color:white !important;
+  margin-left:15px;
+  transition:0.3s;
+}
+
+.nav-link:hover{
+  color:#ffb703 !important;
+}
+
+/* Hero Section */
+
+.hero{
+  height:95vh;
+  background:
+  linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=1600&auto=format&fit=crop');
+
+  background-size:cover;
+  background-position:center;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  color:white;
+}
+
+.hero h1{
+  font-size:60px;
+  font-weight:700;
+}
+
+.hero p{
+  font-size:20px;
+  margin:20px 0;
+}
+
+.btn-custom{
+  background:#ffb703;
+  color:black;
+  padding:12px 30px;
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+  transition:0.3s;
+}
+
+.btn-custom:hover{
+  background:white;
+  transform:translateY(-3px);
+}
+
+/* Section Title */
+
+.section-title{
+  text-align:center;
+  margin-bottom:50px;
+}
+
+.section-title h2{
+  font-size:40px;
+  font-weight:700;
+  color:#111827;
+}
+
+/* Food Cards */
+
+.food-card{
+  border:none;
+  border-radius:20px;
+  overflow:hidden;
+  transition:0.4s;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.food-card:hover{
+  transform:translateY(-10px);
+}
+
+.food-card img{
+  height:250px;
+  width:100%;
+  object-fit:cover;
+}
+
+.card-body{
+  text-align:center;
+  padding:25px;
+}
+
+.price{
+  color:#ff6b00;
+  font-size:20px;
+  font-weight:600;
+}
+
+/* About */
+
+.about{
+  background:white;
+  border-radius:20px;
+  padding:50px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Contact */
+
+.contact-box{
+  background:white;
+  padding:40px;
+  border-radius:20px;
+  box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.form-control{
+  padding:12px;
+  border-radius:10px;
+}
+
+/* Footer */
+
+footer{
+  background:#111827;
+  color:white;
+  text-align:center;
+  padding:20px;
+  margin-top:50px;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:40px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+}
+  
